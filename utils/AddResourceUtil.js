@@ -3,6 +3,7 @@ const fs = require('fs').promises;
 const path = require('path');
 const RESOURCES_FILE = path.join('utils', 'resources.json');
 const TEMPLATE_FILE = path.join('utils', 'resources.template.json');
+
 async function addResource(req, res) {
     try {
         const { name, location, description, owner } = req.body;
