@@ -84,7 +84,7 @@ describe('Unit Tests for Utils', () => {
         expect(response.message).toEqual('Resource updated successfully!');
         expect(response.resource.name).toEqual('Edited Resource Name');
     });
-
+    // test deleteResource
     it('deleteResource should delete resource', async () => {
         const mockData = JSON.stringify([
             {
