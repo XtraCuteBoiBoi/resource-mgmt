@@ -1,10 +1,8 @@
 import { test, expect } from '@playwright/test';
-import fs from 'fs/promises'
-import path from 'path'
-
+import fs from 'fs/promises';
+import path from 'path';
 const BASE_URL = 'http://localhost:5050';
-const RESOURCES_FILE = path.resolve('utils/resources.json')
-
+const RESOURCES_FILE = path.resolve('utils/resources.json');
 test.beforeEach(async () => {
   const initialData = [
     {
@@ -36,6 +34,7 @@ test.beforeEach(async () => {
   );
   console.log('resources.json initialized');
 });
+
 test.describe('Resource Mgmt CRUD Frontend Tests', () => {
   // create
   test('Create Resource', async ({ page }) => {
@@ -46,6 +45,7 @@ test.describe('Resource Mgmt CRUD Frontend Tests', () => {
 
     // Open the Add Resource modal
     await page.locator('button:has-text("Add Resource")').click();
+
     // Fill in the resource details
     await page.locator('#name').fill(resourceName);
     await page.locator('#location').fill('Room 101');
