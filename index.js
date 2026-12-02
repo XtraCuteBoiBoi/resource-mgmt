@@ -19,7 +19,7 @@ app.get('/view-resources', viewResources)
 const { addResource } = require('./utils/AddResourceUtil')
 app.post('/add-resource', addResource);
 
-const { editResource } =  require('./utils/EditResourceUtil')
+const { editResource } = require('./utils/EditResourceUtil')
 app.put('/edit-resource/:id', editResource);
 
 const { deleteResource } = require('./utils/DeleteResourceUtil')
