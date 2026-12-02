@@ -1,4 +1,3 @@
-// @ts-check
 import { test, expect } from '@playwright/test';
 import fs from 'fs/promises'
 import path from 'path'
@@ -154,7 +153,7 @@ test.describe('Resource Mgmt CRUD Frontend Tests', () => {
 
     // Click the Delete button
     await row.locator('button:has-text("Delete")').click();
-    
+
     // Verify that the resource is removed from the table
     await expect(
       page.locator('#tableContent tr', { hasText: resourceName }),
